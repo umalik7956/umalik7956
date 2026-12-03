@@ -28,7 +28,7 @@ I come from civil engineering (B.Sc., Indus University, Karachi) and moved into 
 
 ## 📂 Selected work
 
-* **Blast Furnace 3, Henrichshütte:** corrosion and pollutant assessment of historic cooling boxes (FTIR, colorimetry), M.Sc. coursework report
+* **Blast Furnace 3, Henrichshütte:** condition survey and investigation plan for corrosion of historic cooling boxes, M.Sc. coursework report
 * **HDPE potable water pipes:** paper on ageing of polymer pipes in drinking water service
 * **Lab test rig (2025):** self built rig for dynamic structural and acoustic testing, designed in SolidWorks
 
